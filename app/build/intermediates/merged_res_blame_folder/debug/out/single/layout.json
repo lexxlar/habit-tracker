@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.habittracker.app-mergeDebugResources-3:/layout/fragment_habit_detail.xml",
+        "source": "com.example.habittracker.app-main-6:/layout/fragment_habit_detail.xml"
+    },
+    {
+        "merged": "com.example.habittracker.app-mergeDebugResources-3:/layout/fragment_statistics.xml",
+        "source": "com.example.habittracker.app-main-6:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "com.example.habittracker.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.habittracker.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.habittracker.app-mergeDebugResources-3:/layout/item_habit.xml",
+        "source": "com.example.habittracker.app-main-6:/layout/item_habit.xml"
+    },
+    {
+        "merged": "com.example.habittracker.app-mergeDebugResources-3:/layout/fragment_add_habit.xml",
+        "source": "com.example.habittracker.app-main-6:/layout/fragment_add_habit.xml"
+    },
+    {
+        "merged": "com.example.habittracker.app-mergeDebugResources-3:/layout/fragment_habits.xml",
+        "source": "com.example.habittracker.app-main-6:/layout/fragment_habits.xml"
+    }
+]

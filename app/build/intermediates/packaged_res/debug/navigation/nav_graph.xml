@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/habitsFragment">
+
+    <fragment
+        android:id="@+id/habitsFragment"
+        android:name="com.example.habittracker.ui.habits.HabitsFragment"
+        android:label="Привычки">
+        <action
+            android:id="@+id/action_habits_to_addHabit"
+            app:destination="@id/addHabitFragment"/>
+        <action
+            android:id="@+id/action_habits_to_detail"
+            app:destination="@id/habitDetailFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/addHabitFragment"
+        android:name="com.example.habittracker.ui.habits.AddHabitFragment"
+        android:label="Добавить привычку">
+        <!-- defaultValue для long обязательно должен быть с суффиксом L -->
+        <argument
+            android:name="habitId"
+            app:argType="long"
+            android:defaultValue="-1L"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/habitDetailFragment"
+        android:name="com.example.habittracker.ui.habits.HabitDetailFragment"
+        android:label="Детали">
+        <!-- Аналогично: -1L, а не -1 -->
+        <argument
+            android:name="habitId"
+            app:argType="long"
+            android:defaultValue="-1L"/>
+        <action
+            android:id="@+id/action_detail_to_addHabit"
+            app:destination="@id/addHabitFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.habittracker.ui.statistics.StatisticsFragment"
+        android:label="Статистика"/>
+
+</navigation>

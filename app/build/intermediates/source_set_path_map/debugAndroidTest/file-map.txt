@@ -1,0 +1,4 @@
+com.example.habittracker.test.app-androidTest-0 C:\HabitTracker\app\build\generated\res\resValues\androidTest\debug
+com.example.habittracker.test.app-mergeDebugAndroidTestResources-1 C:\HabitTracker\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.habittracker.test.app-mergeDebugAndroidTestResources-2 C:\HabitTracker\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.habittracker.test.app-merged_res-3 C:\HabitTracker\app\build\intermediates\merged_res\debugAndroidTest
